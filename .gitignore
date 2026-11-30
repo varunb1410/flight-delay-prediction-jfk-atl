@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw datasets
+dataset/*
+!dataset/README.md
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db
