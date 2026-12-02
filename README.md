@@ -174,7 +174,7 @@ The executed notebook also contains the generated tables, graphs and evaluation 
 
 ## Project Demonstration Video
 
-Demonstration video link will be added before submission.
+Demonstration video link will be added soon.
 
 ## Limitations
 
@@ -194,8 +194,8 @@ Demonstration video link will be added before submission.
 
 ## Team Members
 
-- Varun Bhuvanagiri (https://github.com/varunb1410)
-- Lakshmi Nivas Ilapakurthy (https://github.com/Nivas-2003)
+- Varun Bhuvanagiri (https://github.com/varunb1410) - SE26MAID002
+- Lakshmi Nivas Ilapakurthy (https://github.com/Nivas-2003) - SE26MAID026
 
 **Course:** Essentials of Data Science (CS5113)
 
