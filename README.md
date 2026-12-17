@@ -174,7 +174,7 @@ The executed notebook also contains the generated tables, graphs and evaluation 
 
 ## Project Demonstration Video
 
-Demonstration video link will be added soon.
+https://drive.google.com/file/d/1pYP9CXlOC0djFlI4mLaF7SCuVocRoWZZ/view?usp=sharing
 
 ## Limitations
 
